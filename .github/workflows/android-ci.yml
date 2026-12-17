@@ -48,7 +48,7 @@ jobs:
         run: ./gradlew --no-daemon :app:testDebugUnitTest
 
       - name: Upload debug APK
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: CalculatorPlus-debug-${{ github.sha }}
           path: app/build/outputs/apk/debug/*.apk
